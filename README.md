@@ -99,4 +99,5 @@ This project demonstrates an end-to-end data solution combining SQL, machine lea
 ---
 
 ## 👨‍💻 Author
-Shweta Kumari
+V G ovindu Naik
+
